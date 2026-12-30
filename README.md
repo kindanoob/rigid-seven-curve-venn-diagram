@@ -1,5 +1,7 @@
 # A rigid Venn diagram with seven curves and 21 points
 
+[![DOI](https://zenodo.org/badge/github/1517999047.svg)](https://doi.org/10.5281/zenodo.25790667)
+
 A Venn diagram shows every way in which sets can overlap. The usual one with three circles has 8 regions. With seven curves there must be 128 regions, one for every combination of "inside" and "outside".
 
 How few meeting points can such a drawing have? For seven curves the answer is known: 21, and then all seven curves go through every point. But the diagrams of this kind that we know from the literature have a weak spot: some point can be pulled apart into two points, and the drawing is still a Venn diagram. A diagram where this is impossible is called **rigid**. ([PROOF.md](PROOF.md) has the exact definition.)
