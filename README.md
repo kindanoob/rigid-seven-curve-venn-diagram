@@ -73,7 +73,7 @@ This repository was developed under my direction with extensive assistance from 
 - **Claude (Anthropic)** checked the result with its own programs, looked for earlier examples, sorted the hits into 38 different drawings, wrote `check.py`, `older_examples.py` and `classes.cpp`, and drafted the proof and the texts.
 - **I** asked for a problem that is settled by one object, downloaded the older papers and the thesis that Claude could not open, ran `check.py` on my own computer, had Codex check the finished folder, and decided what to publish.
 
-I reviewed the problem statement, the code and the text, and I take full responsibility for this repository.
+I read the problem statement and the short proof, and I looked through the code. I did not verify every step of the proof myself. I take full responsibility for this repository.
 
 What is checked by programs: `check.py` tests that each of the 38 lines is a rigid Venn diagram with seven curves and 21 points, that the 38 are different, and that the picture shows the first one. `codex_check.py` tests the first one in a separate way. What is not checked by programs: the short argument in `PROOF.md` that these tests are enough and that fewer than 21 points are impossible, and the search for earlier examples.
 
